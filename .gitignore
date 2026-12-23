@@ -10,3 +10,6 @@ out
 __pycache__
 /data/*
 !/data/version.json
+AGENTS.md
+CLAUDE.md
+next-env.d.ts

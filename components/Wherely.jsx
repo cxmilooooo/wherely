@@ -139,7 +139,7 @@ export default class Wherely extends Component {
       this.shut();
       if (e.target === this.cv) e.stopPropagation();
     };
-    this.roll = (e) => { if (this.state.menuOpen && !(e.target.closest && e.target.closest('[data-pop]'))) this.shut(); };
+    this.roll = (e) => { if (this.state.menuOpen && performance.now() - this.openedAt > 300 && !(e.target.closest && e.target.closest('[data-pop]'))) this.shut(); };
     window.addEventListener('scroll', this.roll, true);
     window.addEventListener('pointerdown', this.click, true);
     this.keys = (e) => { this.kb = true; if (this.state.intro) { this.open(); return; } if (this.menuKey(e)) return; if (e.key === 'Escape' && !e.defaultPrevented && this.up(false)) { e.preventDefault(); e.stopImmediatePropagation(); } };
@@ -164,6 +164,7 @@ export default class Wherely extends Component {
     const el = e.currentTarget, r = el.getBoundingClientRect(), o = this.root.getBoundingClientRect(), k = o.width / this.root.clientWidth || 1, S = this.state;
     const L = (r.left - o.left) / k, T = (r.top - o.top) / k, H = (r.bottom - o.top) / k, W = r.width / k, w = Math.max({ prof: 268, mas: 250 }[id] || 224, Math.min(W, 300)), below = S.h - H - 20, above = T - 20, over = up || (below < 260 && above > below);
     this.opener = el;
+    this.openedAt = performance.now();
     this.setState({ menu: { id, over, w, x: clamp(12, up ? L + W / 2 - w / 2 : L, S.w - w - 12), y: over ? S.h - T + (up ? 12 : 6) : H + (up === undefined && S.menu ? 8 : 8), h: Math.min(over ? above - 60 : below, 466) }, menuOpen: true, menuOn: -1, dockOn: null, hover: null, hl: null });
     clearTimeout(this.mt);
     this.mt = setTimeout(() => { const l = this.opts(); if (!l.length) return; const cur = l.find((q) => q.getAttribute('aria-selected') === 'true') || l[0], box = cur.parentElement.closest('[data-pop]'); box.scrollTop = Math.max(0, cur.offsetTop - box.clientHeight / 2 + 22); cur.focus({ preventScroll: true }); }, 40);
