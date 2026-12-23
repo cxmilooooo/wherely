@@ -1,0 +1,40 @@
+{
+  "built": "2026-12-23T17:36:23Z",
+  "quarters": [
+    "2025-Q1",
+    "2025-Q2",
+    "2025-Q3",
+    "2025-Q4",
+    "2026-Q1",
+    "2026-Q2",
+    "2026-Q3",
+    "2026-Q4"
+  ],
+  "totals": {
+    "read": 1455193,
+    "approved": 1341145,
+    "lca": 1044117,
+    "perm": 297028,
+    "firms": 122502,
+    "cities": 9873,
+    "withState": 0.9893,
+    "withPay": 0.9985,
+    "withProf": 0.9731,
+    "placed": 0.9563
+  },
+  "tag": "datos-20261223-1736",
+  "url": "https://github.com/cxmilooooo/wherely/releases/download/datos-20261223-1736/wherely.sqlite.gz",
+  "sha256": "3795cda7215e8f053024ae3e50c322134f3fa27bffde9e251f5105dcae91c963",
+  "sources": {
+    "LCA_Disclosure_Data_FY2025_Q1.xlsx": "87690398|Tue, 11 Feb 2025 13:33:49 GMT",
+    "LCA_Disclosure_Data_FY2025_Q2.xlsx": "106951050|Mon, 15 Dec 2025 18:55:50 GMT",
+    "LCA_Disclosure_Data_FY2025_Q3.xlsx": "143867250|Mon, 15 Dec 2025 18:52:48 GMT",
+    "LCA_Disclosure_Data_FY2025_Q4.xlsx": "79134156|Thu, 18 Dec 2025 15:46:27 GMT",
+    "LCA_Disclosure_Data_FY2026_Q1.xlsx": "60623403|Thu, 12 Nov 2026 14:46:40 GMT",
+    "LCA_Disclosure_Data_FY2026_Q2.xlsx": "81161043|Thu, 12 Nov 2026 14:46:04 GMT",
+    "LCA_Disclosure_Data_FY2026_Q3.xlsx": "122427255|Thu, 12 Nov 2026 14:46:30 GMT",
+    "LCA_Disclosure_Data_FY2026_Q4.xlsx": "80152538|Thu, 12 Nov 2026 14:46:23 GMT",
+    "PERM_Disclosure_Data_FY2025_Q4.xlsx": "88753870|Mon, 21 Dec 2026 14:21:23 GMT",
+    "PERM_Disclosure_Data_FY2026_Q4.xlsx": "106517035|Mon, 21 Dec 2026 14:13:46 GMT"
+  }
+}
