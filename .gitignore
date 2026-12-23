@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+.cache
+*.log
+.DS_Store
+.env*
+!.env.example
+.vercel
+__pycache__
+/data/*
+!/data/version.json

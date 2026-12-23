@@ -1,0 +1,53 @@
+{
+  "areas": [
+    { "id": "tec", "label": "Tecnología", "profs": [
+      { "id": "software", "label": "Software", "soc": ["15-1251", "15-1252", "15-1253", "15-1254", "15-1131", "15-1132", "15-1133", "15-1134"] },
+      { "id": "datos", "label": "Datos e IA", "soc": ["15-2", "15-1221", "15-1242", "15-1243", "15-1111", "15-1141"] },
+      { "id": "sistemas", "label": "Sistemas", "soc": ["15-1211", "15-1299", "15-1121", "15-1143", "15-1199", "11-3021"] },
+      { "id": "ciber", "label": "Ciberseguridad", "soc": ["15-1212", "15-1299.04", "15-1299.05", "15-1299.06", "15-1122"] },
+      { "id": "soporte", "label": "Redes y soporte", "soc": ["15-1231", "15-1232", "15-1241", "15-1244", "15-1142", "15-1151", "15-1152"] }
+    ] },
+    { "id": "salud", "label": "Salud", "profs": [
+      { "id": "medicina", "label": "Medicina", "soc": ["29-12", "29-106"] },
+      { "id": "enfermeria", "label": "Enfermería", "soc": ["29-1141", "29-1151", "29-1161", "29-1171", "29-2061"] },
+      { "id": "fisio", "label": "Terapia física y ocupacional", "soc": ["29-1122", "29-1123", "29-1127", "31-2"] },
+      { "id": "lab", "label": "Laboratorio clínico", "soc": ["29-201"] },
+      { "id": "odonto", "label": "Odontología", "soc": ["29-102", "29-1292", "29-2021", "31-9091"] }
+    ] },
+    { "id": "neg", "label": "Negocios", "profs": [
+      { "id": "contaduria", "label": "Contaduría", "soc": ["13-2011", "13-2081", "13-2082", "43-3031"] },
+      { "id": "finanzas", "label": "Finanzas", "soc": ["13-203", "13-204", "13-205", "13-206", "13-207", "13-209", "11-3031", "41-3031"] },
+      { "id": "marketing", "label": "Mercadeo y ventas", "soc": ["13-1161", "11-2", "27-3031", "41-"] },
+      { "id": "gestion", "label": "Gestión de proyectos", "soc": ["13-1082", "15-1299.09"] },
+      { "id": "admin", "label": "Administración", "soc": ["13-10", "13-11", "13-1199", "11-1", "11-3012", "11-3013", "11-3061", "11-3071", "11-3121", "43-"] },
+      { "id": "derecho", "label": "Derecho", "soc": ["23-"] }
+    ] },
+    { "id": "ing", "label": "Ingeniería", "profs": [
+      { "id": "civil", "label": "Ingeniería civil", "soc": ["17-2051", "17-2081", "17-3022", "11-9021"] },
+      { "id": "mecanica", "label": "Ingeniería mecánica", "soc": ["17-2141", "17-2011", "17-2199", "17-3027"] },
+      { "id": "electrica", "label": "Eléctrica y electrónica", "soc": ["17-2061", "17-2071", "17-2072", "17-3023"] },
+      { "id": "industrial", "label": "Ingeniería industrial", "soc": ["17-2111", "17-2112", "17-3026", "11-3051"] },
+      { "id": "quimica", "label": "Química y materiales", "soc": ["17-2041", "17-2131", "17-2031", "19-2031", "19-2032"] }
+    ] },
+    { "id": "edu", "label": "Educación y ciencia", "profs": [
+      { "id": "docencia", "label": "Docencia escolar", "soc": ["25-2", "25-3", "25-9"] },
+      { "id": "universidad", "label": "Docencia universitaria", "soc": ["25-1"] },
+      { "id": "investigacion", "label": "Investigación", "soc": ["19-"] },
+      { "id": "idiomas", "label": "Idiomas", "soc": ["25-1124", "25-3011", "27-3091"] }
+    ] },
+    { "id": "dis", "label": "Diseño y arquitectura", "profs": [
+      { "id": "arquitectura", "label": "Arquitectura", "soc": ["17-101", "17-3011"] },
+      { "id": "grafico", "label": "Diseño gráfico", "soc": ["27-1011", "27-1014", "27-1024"] },
+      { "id": "producto", "label": "Diseño de producto", "soc": ["15-1255", "27-1021"] },
+      { "id": "interiores", "label": "Diseño de interiores", "soc": ["27-1025"] }
+    ] },
+    { "id": "ofi", "label": "Oficios y servicios", "profs": [
+      { "id": "cocina", "label": "Cocina y restaurantes", "soc": ["35-", "11-9051"] },
+      { "id": "construccion", "label": "Construcción", "soc": ["47-", "49-"] },
+      { "id": "limpieza", "label": "Limpieza y jardinería", "soc": ["37-"] },
+      { "id": "plantas", "label": "Plantas y bodegas", "soc": ["51-", "53-7", "45-"] },
+      { "id": "cuidado", "label": "Cuidado de personas", "soc": ["31-1", "39-9"] },
+      { "id": "conduccion", "label": "Conducción", "soc": ["53-3"] }
+    ] }
+  ]
+}

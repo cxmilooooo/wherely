@@ -1,0 +1,4 @@
+body { margin: 0; background: #F4F6FB; }
+input[type='search']::-webkit-search-cancel-button { display: none; }
+input[type='search']:focus { outline: none; }
+label:focus-within { box-shadow: 0 0 0 2px rgba(63, 95, 232, 0.55); }

@@ -1,0 +1,22 @@
+[
+  { "id": "CO", "label": "Colombia", "dol": "COLOMBIA" },
+  { "id": "MX", "label": "México", "dol": "MEXICO" },
+  { "id": "VE", "label": "Venezuela", "dol": "VENEZUELA" },
+  { "id": "PE", "label": "Perú", "dol": "PERU" },
+  { "id": "AR", "label": "Argentina", "dol": "ARGENTINA" },
+  { "id": "EC", "label": "Ecuador", "dol": "ECUADOR" },
+  { "id": "CL", "label": "Chile", "dol": "CHILE" },
+  { "id": "BO", "label": "Bolivia", "dol": "BOLIVIA" },
+  { "id": "GT", "label": "Guatemala", "dol": "GUATEMALA" },
+  { "id": "SV", "label": "El Salvador", "dol": "EL SALVADOR" },
+  { "id": "HN", "label": "Honduras", "dol": "HONDURAS" },
+  { "id": "NI", "label": "Nicaragua", "dol": "NICARAGUA" },
+  { "id": "CR", "label": "Costa Rica", "dol": "COSTA RICA" },
+  { "id": "PA", "label": "Panamá", "dol": "PANAMA" },
+  { "id": "DO", "label": "Rep. Dominicana", "dol": "DOMINICAN REPUBLIC" },
+  { "id": "CU", "label": "Cuba", "dol": "CUBA" },
+  { "id": "PY", "label": "Paraguay", "dol": "PARAGUAY" },
+  { "id": "UY", "label": "Uruguay", "dol": "URUGUAY" },
+  { "id": "BR", "label": "Brasil", "dol": "BRAZIL" },
+  { "id": "ES", "label": "España", "dol": "SPAIN" }
+]
